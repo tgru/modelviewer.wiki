@@ -1,5 +1,3 @@
-# Roadmap
-
 Here is a rough list of features, which are planned to get (or already are) implemented. There is no release schedule.
 
 ## Version 1.0
