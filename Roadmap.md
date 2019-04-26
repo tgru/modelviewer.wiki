@@ -4,12 +4,12 @@ Here is a rough list of features, which are planned to get (or already are) impl
 
 - [x] Rendering the 3D model in an modal window at opening it in the files app
 - [x] `stl` support
-- [ ] Zooming the model
-- [ ] Panning the model
-- [ ] Rotating the model
+- [x] Zooming the model
+- [x] Panning the model
+- [x] Rotating the model
 - [x] Normal view
-- [ ] Automatic zoom
-
+- [x] Automatic zoom
+- [ ] Support Nextcloud Makefile
 
 ## Views
 
